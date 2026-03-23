@@ -1,0 +1,75 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Terraform (CRITICAL)
+# =========================
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+
+# =========================
+# AWS / Credentials
+# =========================
+*.pem
+*.key
+*.crt
+.env
+.env.*
+.aws/
+credentials
+
+# =========================
+# Docker
+# =========================
+*.tar
+*.log
+
+# =========================
+# Node / Python (if used)
+# =========================
+node_modules/
+__pycache__/
+*.pyc
+
+# =========================
+# Build artifacts
+# =========================
+dist/
+build/
+tmp/
+out/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Security / Sensitive
+# =========================
+secrets.json
+*.secret
+*.bak
+
+# =========================
+# IDE local configs
+# =========================
+*.local
